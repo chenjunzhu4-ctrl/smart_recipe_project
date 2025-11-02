@@ -1,0 +1,30 @@
+{
+  "recipes": [
+    {
+      "name": "Tomato Egg Stir-fry",
+      "ingredients": ["egg", "tomato", "salt", "oil", "spring onion"],
+      "tags": ["vegetarian"],
+      "nutrition": {
+        "calories": 350,
+        "sugar": 6,
+        "sodium": 450,
+        "fiber": 3,
+        "veggies": 2
+      },
+      "image_path": "images/tomato_egg.png"
+    },
+    {
+      "name": "Garlic Spinach",
+      "ingredients": ["spinach", "garlic", "salt", "oil"],
+      "tags": ["vegetarian", "vegan", "gluten_free"],
+      "nutrition": {
+        "calories": 180,
+        "sugar": 2,
+        "sodium": 300,
+        "fiber": 4,
+        "veggies": 3
+      },
+      "image_path": "images/garlic_spinach.png"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+Title: Smart Recipe Generator
+
+Description:
+Smart Recipe Generator is a Python-based tool that recommends dishes based on the ingredients you already have at home. The program loads recipes from a local JSON database, calculates an ingredient match score, and combines it with a health index (0–100) to rank the best options. Users can also filter by diet tags such as “vegetarian”, “vegan”, or “gluten_free”. It is lightweight, runs fully offline, and does not require a database server, making it easy for tutors and classmates to run. Ideal for students, busy workers, and anyone who often asks: “What can I cook today?”
